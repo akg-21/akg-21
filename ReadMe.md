@@ -19,6 +19,23 @@
 
 ---
 
+## ⚡ Featured: Nampix
+
+**A modern replacement for XAMPP, for Windows and Linux.** One command sets up Apache or nginx, PHP (several versions side by side), MariaDB and phpMyAdmin. Then `nampix new` creates a project with its own local URL like `https://shop.test`, a trusted HTTPS certificate, a database and the hosts file entry.
+
+- 🧱 Apache or nginx, PHP 8.x per project, MariaDB, phpMyAdmin, plus optional Redis, PostgreSQL, Memcached, Mailpit and Adminer
+- 🔒 Trusted local HTTPS with no browser warnings, local-only by default, checksum-verified downloads
+- 📦 Clone a git repo and set it up in one step, including Node, Python and Go apps
+- 📱 Open a project from your phone on the same Wi-Fi with `nampix lan shop on`
+
+<p>
+  <a href="https://github.com/akg-21/nampix-releases/releases/latest"><img src="https://img.shields.io/badge/Download-Nampix-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="Download Nampix" /></a>
+  <img src="https://img.shields.io/badge/Built%20with-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Built with Go" />
+  <img src="https://img.shields.io/badge/Windows%20%7C%20Linux-555?style=for-the-badge" alt="Windows and Linux" />
+</p>
+
+---
+
 ## 👋 Hey, I'm Ajay
 
 I'm a backend developer who has been shipping production code since 2022, first as a freelancer and then on product teams. Most of my days are spent in **Spring Boot** and **PHP (Laravel, Yii2)**, designing REST APIs, shaping MySQL schemas, and making slow endpoints fast.
